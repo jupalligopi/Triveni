@@ -22,8 +22,8 @@ h1{font-size:clamp(46px,7vw,76px);line-height:1.05}
 .hero p{font-size:19px;line-height:1.8;color:#ffe0ef;margin:25px 0}
 .btn{border:0;border-radius:30px;padding:13px 22px;margin:5px;color:#fff;background:linear-gradient(135deg,#ff0080,#ff7b00,#6a00ff);font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 0 20px #ff0080;transition:.3s}
 .btn:hover{transform:translateY(-4px) scale(1.04)}
-.sridevi-card{min-height:480px;border:3px solid var(--gold);border-radius:35px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:radial-gradient(circle at 50% 25%,#ffd166,#ff4f9a 20%,#74106f 55%,#190020);box-shadow:0 0 30px #ff0080,0 0 80px #6a00ff;animation:float 3s infinite alternate}
-.avatar{font-size:125px}.sridevi-card h2{font-size:40px;margin:15px 0 8px}
+.triveni-card{min-height:480px;border:3px solid var(--gold);border-radius:35px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:radial-gradient(circle at 50% 25%,#ffd166,#ff4f9a 20%,#74106f 55%,#190020);box-shadow:0 0 30px #ff0080,0 0 80px #6a00ff;animation:float 3s infinite alternate}
+.avatar{font-size:125px}.triveni-card h2{font-size:40px;margin:15px 0 8px}
 @keyframes float{to{transform:translateY(-12px)}}
 section{padding:85px 8%}.title{text-align:center;margin-bottom:38px}.title h2{font-size:clamp(30px,5vw,45px);color:var(--gold)}.title p{margin-top:10px;color:#ffd6e7;font-size:18px}
 .message-box,.wish-box,.wish-result,.magic-box{max-width:1000px;margin:auto;padding:40px 28px;text-align:center;border-radius:28px;background:var(--card);border:1px solid #ff75bd;box-shadow:0 0 35px rgba(255,0,128,.3)}
@@ -60,13 +60,13 @@ textarea{height:120px;resize:vertical}
 .top-btn{position:fixed;right:20px;bottom:20px;width:48px;height:48px;border:0;border-radius:50%;background:var(--gold);cursor:pointer;font-size:20px;display:none;z-index:90}
 footer{text-align:center;padding:40px;background:#050008;color:#ffd6e8}
 .theme-btn{background:transparent;border:1px solid var(--gold);color:var(--gold);border-radius:20px;padding:7px 12px;cursor:pointer}
-@media(max-width:850px){header{flex-direction:column}.hero{grid-template-columns:1fr;text-align:center}.wish-container{grid-template-columns:1fr}.sridevi-card{min-height:400px}}
+@media(max-width:850px){header{flex-direction:column}.hero{grid-template-columns:1fr;text-align:center}.wish-container{grid-template-columns:1fr}.triveni-card{min-height:400px}}
 </style>
 </head>
 <body>
 
 <header>
-<div class="logo">🪢 Triveni Rakhi Celebration</div>
+<div class="logo">🪢 Triveni's Rakhi Celebration</div>
 <nav>
 <a href="#home">Home</a><a href="#message">Message</a><a href="#gallery">Gallery</a><a href="#gifts">🎁 Gifts</a><a href="#wishes">Wishes</a><a href="#magic">Magic</a>
 <button class="theme-btn" onclick="toggleTheme()">🌙 Theme</button>
@@ -81,7 +81,7 @@ footer{text-align:center;padding:40px;background:#050008;color:#ffd6e8}
 <button class="btn" onclick="createMagic(90)">✨ Magic for Triveni</button>
 <a href="#gifts"><button class="btn">🎁 Gifts for Triveni</button></a>
 </div>
-<div class="sridevi-card">
+<div class="triveni-card">
 <div class="avatar">👧🌸</div>
 <h2>My Dear Sister<br>Triveni ❤️</h2>
 <p>Beautiful • Special • Forever Loved</p>
@@ -89,11 +89,11 @@ footer{text-align:center;padding:40px;background:#050008;color:#ffd6e8}
 </section>
 
 <section id="message">
-<div class="title"><h2>💖 A Special Message for Triveni💖</h2><p>From your brother, with lots of love</p></div>
+<div class="title"><h2>💖 A Special Message for Triveni 💖</h2><p>From your brother, with lots of love</p></div>
 <div class="message-box">
 <div class="rakhi-icon">🪢✨</div>
 <h2>Dear Triveni ❤️</h2>
-<p>You are not just my sister.<br><br>You are my childhood partner, my best friend, my biggest supporter and one of the most beautiful parts of my life.<br><br>Thank you for all the laughter, memories, support and happiness you bring into my life.<br><br>May your life always be filled with happiness, success, good health and beautiful dreams.<br><br>No matter where life takes us, you will always have a special place in my heart.<br><br>🪢 Our brother and sister bond will remain forever. ❤️<br><br><b>Happy Raksha Bandhan, Sridevi! 🌸</b><br><br>With lots of love,<br><b>Your Brother ❤️</b></p>
+<p>You are not just my sister.<br><br>You are my childhood partner, my best friend, my biggest supporter and one of the most beautiful parts of my life.<br><br>Thank you for all the laughter, memories, support and happiness you bring into my life.<br><br>May your life always be filled with happiness, success, good health and beautiful dreams.<br><br>No matter where life takes us, you will always have a special place in my heart.<br><br>🪢 Our brother and sister bond will remain forever. ❤️<br><br><b>Happy Raksha Bandhan, Triveni! 🌸</b><br><br>With lots of love,<br><b>Your Brother ❤️</b></p>
 <br><button class="btn" onclick="createMagic(100)">⭐ Send 100 Stars to Triveni</button>
 </div>
 </section>
@@ -111,7 +111,7 @@ footer{text-align:center;padding:40px;background:#050008;color:#ffd6e8}
 </section>
 
 <section class="gifts-section" id="gifts">
-<div class="title"><h2>🎁 Special Gifts for Triveni🎁</h2><p>Click a gift to unlock a surprise</p></div>
+<div class="title"><h2>🎁 Special Gifts for Triveni 🎁</h2><p>Click a gift to unlock a surprise</p></div>
 <div class="gift-grid">
 <script>
 const gifts=[
@@ -123,12 +123,12 @@ const gifts=[
 ["🎀","Mystery Box","A magical box full of joy.","Mystery unlocked! Your gift box is full of happiness and love! 🎉"],
 ["🧸","Cute Teddy","A soft gift and a big hug.","A cute teddy is sending a big virtual hug! ❤️"],
 ["✈️","Travel Surprise","Make beautiful memories together.","Adventure unlocked! A wonderful trip is waiting! 🌍"],
-["🌸","Flower Bouquet","Beautiful flowers with love.","Beautiful flowers for the beautiful Sridevi! ❤️"],
+["🌸","Flower Bouquet","Beautiful flowers with love.","Beautiful flowers for the beautiful Triveni! ❤️"],
 ["📚","Books","A new story and adventure.","A beautiful new adventure is waiting inside your book! 📖✨"],
 ["🎧","Music Gift","Music made for happy moments.","Turn up the happiness! A musical surprise is ready! 🎶"],
 ["🎨","Personalized Gift","A gift made from memories.","A personalized gift makes every memory special! 💝"]
 ];
-document.write(gifts.map(g=><div class="gift-card"><div class="gift-icon">${g[0]}</div><h3>${g[1]}</h3><p>${g[2]}</p><button class="gift-btn" onclick="showGift('🎁 Dear Sridevi, ${g[3]}')">Open Surprise</button></div>).join(""));
+document.write(gifts.map(g=><div class="gift-card"><div class="gift-icon">${g[0]}</div><h3>${g[1]}</h3><p>${g[2]}</p><button class="gift-btn" onclick="showGift('🎁 Dear Triveni, ${g[3]}')">Open Surprise</button></div>).join(""));
 </script>
 </div>
 <div id="giftResult">🎁 Triveni, choose any gift to reveal your special surprise!</div>
@@ -151,7 +151,7 @@ document.write(gifts.map(g=><div class="gift-card"><div class="gift-icon">${g[0]
 
 <section class="magic-section" id="magic">
 <div class="magic-box">
-<div class="title"><h2>🌟 A Magical Page for Triveni🌟</h2><p>Open a beautiful full-screen message</p></div>
+<div class="title"><h2>🌟 A Magical Page for Triveni 🌟</h2><p>Open a beautiful full-screen message</p></div>
 <div class="counter">✨ Visitors can create their own stars, wishes and surprises — all inside this single HTML file.</div>
 <button class="btn" onclick="openMagicPage()">🚀 Open Magic Page</button>
 </div>
@@ -163,7 +163,7 @@ document.write(gifts.map(g=><div class="gift-card"><div class="gift-icon">${g[0]
 <div id="magicPage">
 <div class="magic-content">
 <h1>✨ Dear Triveni ❤️ ✨</h1>
-<p>You are not just my sister.<br><br>You are my childhood partner, my best friend, my biggest supporter and a beautiful part of my life.<br><br>Thank you for all the wonderful memories, laughter and happiness.<br><br>May every dream of yours come true. May your smile always shine. May your life be filled with happiness, success and love.<br><br>No matter how much life changes, our brother and sister bond will always remain special.<br><br>🪢 Our bond is forever. 🪢<br><br>❤️ Happy Raksha Bandhan, Sridevi! ❤️<br><br>With lots of love,<br><b>Your Brother ❤️</b></p>
+<p>You are not just my sister.<br><br>You are my childhood partner, my best friend, my biggest supporter and a beautiful part of my life.<br><br>Thank you for all the wonderful memories, laughter and happiness.<br><br>May every dream of yours come true. May your smile always shine. May your life be filled with happiness, success and love.<br><br>No matter how much life changes, our brother and sister bond will always remain special.<br><br>🪢 Our bond is forever. 🪢<br><br>❤️ Happy Raksha Bandhan, Triveni! ❤️<br><br>With lots of love,<br><b>Your Brother ❤️</b></p>
 <button class="btn" onclick="closeMagicPage()">← Back to Celebration</button>
 </div>
 </div>
@@ -181,7 +181,7 @@ function createMagic(count=60){
 }
 function showGift(message){document.getElementById("giftResult").innerHTML=message;createMagic(45)}
 function generateWish(){
- let name=document.getElementById("sisterName").value.trim()||"Sridevi";
+ let name=document.getElementById("sisterName").value.trim()||"Triveni";
  let type=document.getElementById("wishType").value;
  let personal=document.getElementById("personalMessage").value.trim();
  const wishes={
